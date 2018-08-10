@@ -1,3 +1,7 @@
-Welcome to the wiki. 
+This is tutorial how to setup Load balancer using Apache2 as a proxy and 2 local tomcats. Im using ubuntu OS. This tutorial is tested by myself and already been use in production.
 
-This is tutorial or instruction how to setup load balancer using Apache2 and Tomcats in Ubuntu OS.
+By doing this, you aware on the risk of failure and some misbehaving with your application. By the way, this is learning process. Just keep trying. :)
+
+So here you go.. Below is the architecture that we will implement.
+
+![Basic Load balancer](http://funkyimg.com/i/2KhhN.jpg)
