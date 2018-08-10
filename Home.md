@@ -5,3 +5,6 @@ By doing this, you aware on the risk of failure and some misbehaving with your a
 So here you go.. Below is the architecture that we will implement.
 
 ![Basic Load balancer](http://funkyimg.com/i/2KhhN.jpg)
+
+
+Any feedback, you can create an issue or you can email me to shamsul.saleh@gmail.com.
